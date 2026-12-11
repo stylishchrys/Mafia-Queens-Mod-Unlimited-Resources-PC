@@ -87,3 +87,4 @@ Community forum: https://ero-games.forumotion.com/f39-mafia-queens-hack
 ## Keywords
 
 *mafia queens mod, mafia queens mod download, mafia queens unlocked, mafia queens full version, mafia queens mod menu, mafia queens mod pc, mafia queens mod steam, mafia queens hack, mafia queens unlimited gems, mafia queens all scene, mafia queens*
+ 
